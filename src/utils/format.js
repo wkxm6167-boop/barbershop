@@ -1,0 +1,1 @@
+export const formatMoney = (val) => Number(val || 0).toLocaleString("ru-RU");
